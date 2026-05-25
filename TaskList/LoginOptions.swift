@@ -8,6 +8,5 @@
 enum LoginOptions {
     case google
     case apple
-    case facebook
     case email
 }
