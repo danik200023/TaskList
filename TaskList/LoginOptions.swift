@@ -10,4 +10,5 @@ enum LoginOptions {
     case apple
     case facebook
     case email
+    case yandex
 }
